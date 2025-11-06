@@ -1,0 +1,6 @@
+Tecnologias que serão utilizadas no desenvolvimento do aplicativo
+- Html
+- Css
+- Backend
+- Front-end
+- JavaScript
